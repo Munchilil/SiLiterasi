@@ -34,7 +34,7 @@ Persyaratan: **Python 3.8+** (Tkinter sudah bawaan Python, tidak perlu instal li
 
 ```bash
 git clone https://github.com/Munchilil/SiLiterasi.git
-cd <NAMA-REPO>
+cd SiLiterasi
 python perpustakaan_tkinter_modern.py
 ```
 
