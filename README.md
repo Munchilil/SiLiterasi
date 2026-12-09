@@ -33,7 +33,7 @@ Proyek UAS mata kuliah **Pemrograman Dasar**, Program Studi Sains Data, FMIPA, U
 Persyaratan: **Python 3.8+** (Tkinter sudah bawaan Python, tidak perlu instal library tambahan).
 
 ```bash
-git clone https://github.com/Munchilil/<NAMA-REPO>.git
+git clone https://github.com/Munchilil/SiLiterasi.git
 cd <NAMA-REPO>
 python perpustakaan_tkinter_modern.py
 ```
