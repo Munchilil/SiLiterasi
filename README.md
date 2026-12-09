@@ -25,6 +25,7 @@ Proyek UAS mata kuliah **Pemrograman Dasar**, Program Studi Sains Data, FMIPA, U
 ├── perpustakaan.py                   # logika: class Buku & Perpustakaan
 ├── perpustakaan_tkinter_modern.py    # tampilan GUI (file yang dijalankan)
 ├── Laporan_Akhir_Perpustakaan_Mini.docx
+├── Implementasi_Program.docx
 ├── README.md
 └── .gitignore
 ```
