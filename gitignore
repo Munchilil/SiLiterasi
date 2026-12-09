@@ -1,0 +1,18 @@
+# Data runtime (dibuat otomatis saat program dijalankan; berisi akun & hash kata sandi)
+data_pengguna.json
+data_pengguna.json.rusak
+data_perpustakaan.json
+data_perpustakaan.json.rusak
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
