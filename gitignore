@@ -3,6 +3,7 @@ data_pengguna.json
 data_pengguna.json.rusak
 data_perpustakaan.json
 data_perpustakaan.json.rusak
+desktop.ini
 *.tmp
 
 # Python
