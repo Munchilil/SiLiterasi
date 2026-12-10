@@ -1,11 +1,6 @@
 """
-Perpustakaan Mini - Kerangka Project UAS Pemrograman Dasar
+Perpustakaan Mini - Project UAS Pemrograman Dasar
 Materi: Loop, List/Tuple/Set/Dict, OOP, Tkinter
-
-Urutan pengerjaan yang disarankan:
-  1. Lengkapi class Buku
-  2. Lengkapi class Perpustakaan, tes lewat terminal (fungsi uji_terminal)
-  3. Baru buat GUI (class AplikasiGUI)
 """
 
 import csv
