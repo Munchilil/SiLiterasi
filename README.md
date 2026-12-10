@@ -24,8 +24,8 @@ Proyek UAS mata kuliah **Pemrograman Dasar**, Program Studi Sains Data, FMIPA, U
 .
 ├── perpustakaan.py                   # logika: class Buku & Perpustakaan
 ├── perpustakaan_tkinter_modern.py    # tampilan GUI (file yang dijalankan)
-├── Laporan_Akhir_Perpustakaan_Mini.docx
-├── Implementasi_Program.docx
+├── Laporan_Akhir_Perpustakaan_Mini.pdf
+├── Implementasi_Program.pdf
 ├── README.md
 └── .gitignore
 ```
@@ -52,6 +52,6 @@ File `data_perpustakaan.json` dan `data_pengguna.json` dibuat otomatis di folder
 Dosen pengampu: Siska Puspitaningsih, S.Kom., M.Kom.
 
 ## Dokumen & video
-- Laporan akhir: [`Laporan_Akhir_Perpustakaan_Mini.docx`](Laporan_Akhir_Perpustakaan_Mini.docx)
-- Implementasi program: [`Implementasi_Program.docx`](Implementasi_Program.docx)
+- Laporan akhir: [`Laporan_Akhir_Perpustakaan_Mini.pdf`](Laporan_Akhir_Perpustakaan_Mini.pdf)
+- Implementasi program: [`Implementasi_Program.pdf`](Implementasi_Program.pdf)
 - Video presentasi (YouTube): <TEMPEL-LINK-DI-SINI>
