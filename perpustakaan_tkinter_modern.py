@@ -26,7 +26,7 @@ Fitur login:
     - Salah kata sandi 5 kali -> login dikunci 30 detik.
     - Menu Akun: Ganti Kata Sandi, Kelola Pengguna (admin), Logout.
 
-Kemudahan saat mengembalikan buku (sama seperti versi PySide6):
+Kemudahan saat mengembalikan buku:
     - Klik sebuah baris di jendela "Sedang Dipinjam" -> ID buku dan nama peminjam
       langsung terisi di form utama, tinggal tekan "Kembalikan".
     - Kolom nama peminjam punya autocomplete: muncul saran nama yang sudah ada
