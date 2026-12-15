@@ -54,4 +54,4 @@ Dosen pengampu: Siska Puspitaningsih, S.Kom., M.Kom.
 ## Dokumen & video
 - Laporan akhir: [`Laporan_Akhir_Perpustakaan_Mini.pdf`](Laporan_Akhir_Perpustakaan_Mini.pdf)
 - Implementasi program: [`Implementasi_Program.pdf`](Implementasi_Program.pdf)
-- Video presentasi (YouTube): <TEMPEL-LINK-DI-SINI>
+- Video presentasi (YouTube): <https://youtu.be/iZ1GlpWe2BU>
